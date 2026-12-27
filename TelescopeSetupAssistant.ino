@@ -1,6 +1,9 @@
 /* TelescopeSetupAssistant
  * Version 1.0.0 - December 26, 2026
- * Main Sketch
+ * 
+ * Arduino sketch to help with telescope setup, specifically to align with North, and to level a Dobsonian tube when doing initial setup.
+ *
+ * Written for a Sparkfun Redboard Turbo that reads an SCL3300 inclinometer via SPI interface using David Armstrong's library, and reads an HMC6343 Digital compass using IIC protocol and uses the WMM_Tinier libary to compensate for magnetic variation, and then writes out the current tilt and corrected compass heading to a SparkFun Micro OLED Breakout (Qwiic) display.  It adds a Sparkfun GPS SAM-M8Q (Qwiic) to get the latitude and longitude and date/time variaables, and also adds tilt-compensated compass heading math combining the SCL3300 roll/pitch with the HMC6343.  Displays signed level-offset angles (-90° to +90°) instead of 0°–360° tilt angles for the tilt display.  For the corrected compass heading, AI choose to smooth out the display jitter with a method that gives least jitter.
 */
 
 #include <SPI.h>
