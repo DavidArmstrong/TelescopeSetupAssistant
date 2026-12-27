@@ -20,7 +20,7 @@ Install these libraries via the Arduino Library Manager (or from their respectiv
 2. SparkFun HMC6343 Arduino Library (sparkfun/SparkFun_HMC6343_Arduino_Library)<br>
 3. WMM_Tinier by David Armstrong (DavidArmstrong/WMM_Tinier)<br>
 4. SparkFun Qwiic OLED Arduino Library (sparkfun/SparkFun_Qwiic_OLED_Arduino_Library)<br>
-5. SparkFun u-blox GNSS Arduino Library via the Arduino Library Manager (or view the source code in SparkFun's u-blox GNSS GitHub repository and SparkFun_u-blox_GNSS_Arduino_Library.h for configuring and processing u-blox GNSS modules over I2C).
+5. SparkFun u-blox GNSS Arduino Library via the Arduino Library Manager (or view the source code in SparkFun's u-blox GNSS GitHub repository and SparkFun_u-blox_GNSS_Arduino_Library.h for configuring and processing u-blox GNSS modules over I2C). See  https://github.com/sparkfun/SparkFun_u-blox_GNSS_Arduino_Library/archive/main.zip
 
 
 ### SparkFun RedBoard Turbo Wiring Notes
