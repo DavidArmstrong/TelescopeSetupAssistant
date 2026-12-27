@@ -15,7 +15,7 @@ This Arduino sketch is written for a Sparkfun Redboard Turbo that reads an SCL33
 
 Required Libraries
 
-Install these four libraries via the Arduino Library Manager (or from their respective GitHub repositories):
+Install these libraries via the Arduino Library Manager (or from their respective GitHub repositories):
 1. SCL3300 by David Armstrong (DavidArmstrong/SCL3300)
 2. SparkFun HMC6343 Arduino Library (sparkfun/SparkFun_HMC6343_Arduino_Library)
 3. WMM_Tinier by David Armstrong (DavidArmstrong/WMM_Tinier)
